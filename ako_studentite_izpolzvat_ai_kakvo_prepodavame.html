@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/clipboard/clipboard.min.js"></script>
+<script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/tabby.min.js"></script>
+<script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/popper.min.js"></script>
+<script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.27">
+
+  <title>Ако студентите използват ИИ, какво преподаваме?</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/dist/theme/quarto-0fde88a82f0356838740f155f1088782.css">
+  <link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Ако студентите използват ИИ, какво преподаваме?</h1>
+  <p class="subtitle">Висше образование, сигнализиране и смисълът на ученето в ерата на изкуствения интелект</p>
+
+<div class="quarto-title-authors">
+</div>
+
+</section>
+<section id="един-въпрос" class="slide level2">
+<h2>Един въпрос</h2>
+<p>Ако студентите вече могат да използват ИИ, за да генерират:</p>
+<ul>
+<li class="fragment">резюмета</li>
+<li class="fragment">есета</li>
+<li class="fragment">код</li>
+<li class="fragment">слайдове</li>
+<li class="fragment">аудио &amp; видео</li>
+<li class="fragment">правдоподобен анализ</li>
+</ul>
+<div class="fragment">
+<p>тогава каква, точно, е добавената стойност на университета?</p>
+</div>
+<div class="fragment">
+<p>Не просто как се произвеждат думи.</p>
+</div>
+<div class="fragment">
+<p>Принудени сме да се запитаме за какво <strong>служи</strong> образованието.</p>
+</div>
+</section>
+<section id="старият-имплицитен-модел" class="slide level2">
+<h2>Старият имплицитен модел</h2>
+<p>Пред появата на генеративния ИИ висшето образование работи по един сравнително устойчив модел:</p>
+<ul>
+<li class="fragment">преподавателите представят съдържание</li>
+<li class="fragment">студентите го научават и изготвят задания</li>
+<li class="fragment">оценките измерват студетнското представяне по критериите на преподавателя</li>
+<li class="fragment">оценките в дипломите сигнализират компетентност</li>
+</ul>
+<div class="fragment">
+<p>Този модел смесва две различни неща:</p>
+</div>
+<div class="fragment">
+<ol type="1">
+<li class="fragment"><strong>учене</strong></li>
+<li class="fragment"><strong>сигнализиране</strong></li>
+</ol>
+</div>
+</section>
+<section id="дипломата-никога-не-е-била-само-знание" class="slide level2">
+<h2>Дипломата никога не е била само знание</h2>
+<p>Дипломата винаги е сигнализирала нещо повече от овладяване на учебното съдържание.</p>
+<div class="fragment">
+<p>Тя може да сигнализира и:</p>
+</div>
+<ul>
+<li class="fragment">постоянство</li>
+<li class="fragment">надеждност</li>
+<li class="fragment">грамотност</li>
+<li class="fragment">адаптиране</li>
+<li class="fragment">съобразяване с институционалните стандарти</li>
+<li class="fragment">способност да се завършват трудни, отложени във времето задачи</li>
+</ul>
+<div class="fragment">
+<p>Следователно университетът не просто предава знание.</p>
+</div>
+<div class="fragment">
+<p>Той създава и <strong>достоверен публичен сигнал</strong>.</p>
+</div>
+</section>
+<section id="какво-променя-ии" class="slide level2">
+<h2>Какво променя ИИ</h2>
+<p>ИИ не премахва ученето.</p>
+<div class="fragment">
+<p>Той променя връзката между <strong>учене</strong>, <strong>резултат</strong> и <strong>свидетелство</strong>.</p>
+</div>
+<ul>
+<li class="fragment">приемливият резултат вече е евтин</li>
+<li class="fragment">видимата работа се възлага по-лесно на външен източник</li>
+<li class="fragment">добре изгладеният текст вече не е силно свидетелство за разбиране</li>
+<li class="fragment">преподавателите могат да виждат продукта, но не винаги работата зад него</li>
+</ul>
+</section>
+<section id="истинският-проблем-не-е-просто-плагиатството" class="slide level2">
+<h2>Истинският проблем не е просто плагиатството</h2>
+<p>По-дълбокият проблем е <strong>размиването на сигнала</strong>.</p>
+<div class="fragment">
+<p>Ако ИИ помага да се произвежда работа, която изглежда компетентна, тогава:</p>
+</div>
+<ul>
+<li class="fragment">разпределението на оценките се променя</li>
+<li class="fragment">оценките стават по-трудни за тълкуване</li>
+<li class="fragment">писмените задания се превръщат в по-слаби сигнали</li>
+<li class="fragment">работодателите следва да се доверяват по-малко на дипломите</li>
+<li class="fragment">самите студенти могат да объркат генерирания резултат с действително знание</li>
+</ul>
+<div class="fragment">
+<p>Въпросът от началото се превръща в:</p>
+</div>
+<div class="fragment">
+<p><strong>Какво показва една висока оценка сега?</strong></p>
+</div>
+</section>
+<section id="ако-резултатът-поевтинява-стойността-се-премества-другаде" class="slide level2">
+<h2>Ако резултатът поевтинява, стойността се премества другаде</h2>
+<p>Когато едно нещо стане лесно достъпно, други неща стават по-ценни.</p>
+<div class="fragment">
+<p>При ИИ какво става по-оскъдно?</p>
+</div>
+<ul>
+<li class="fragment">преценка</li>
+<li class="fragment">интерпретация</li>
+<li class="fragment">проверка</li>
+<li class="fragment">формулиране на проблема</li>
+<li class="fragment">отговорно вземане на решения</li>
+<li class="fragment">способността да защитиш позиция под въпроси</li>
+</ul>
+</section>
+<section id="и-така-какво-преподаваме" class="slide level2">
+<h2>И така, какво преподаваме?</h2>
+<p>Ние трябва да учим студентите да:</p>
+<ul>
+<li class="fragment">задават по-добри въпроси, преди да генерират отговори</li>
+<li class="fragment">различават правдоподобното от истината</li>
+<li class="fragment">проверяват източници, логика и допускания</li>
+<li class="fragment">свързват идеи с реални институции и последици</li>
+<li class="fragment">поемат отговорност за дадено заключение</li>
+</ul>
+<div class="fragment">
+<p>Това е преход от <strong>произвеждане на текст</strong> към <strong>интелектуална преценка</strong>.</p>
+</div>
+</section>
+<section id="ученето-не-е-същото-нещо-като-генерирането" class="slide level2">
+<h2>Ученето не е същото нещо като генерирането</h2>
+<p>ИИ може да помогне да се произведе отговор.</p>
+<div class="fragment">
+<p>Но образованието все още изисква:</p>
+</div>
+<ul>
+<li class="fragment">да обясниш защо този отговор е добър</li>
+<li class="fragment">да посочиш какво липсва</li>
+<li class="fragment">да сравниш алтернативи</li>
+<li class="fragment">да разпознаеш кога инструмента греши</li>
+<li class="fragment">да адаптираш отговора към реален контекст</li>
+</ul>
+<div class="fragment">
+<p>Използването на ИИ не е краят на ученето.</p>
+</div>
+<div class="fragment">
+<p>Използването на ИИ <strong>без преценка</strong> само го обезсмисля.</p>
+</div>
+</section>
+<section id="какво-студентите-трябва-да-се-научат-да-правят-с-ии" class="slide level2">
+<h2>Какво студентите трябва да се научат да правят с ИИ</h2>
+<p>Целта не трябва да бъде:</p>
+<ul>
+<li class="fragment">да се преструваме, че ИИ не съществува</li>
+<li class="fragment">да го забраняваме навсякъде</li>
+<li class="fragment">да третираме всяка употреба като интелектуален провал</li>
+</ul>
+<div class="fragment">
+<p>Целта трябва да бъде да се научим как да го използваме добре:</p>
+</div>
+<ul>
+<li class="fragment">като инструмент за изследване</li>
+<li class="fragment">като партньор за първа версия</li>
+<li class="fragment">като източник на контраст и критика</li>
+<li class="fragment">като нещо, което все пак трябва да бъде проверявано и насочвано</li>
+</ul>
+</section>
+<section id="как-трябва-да-се-промени-оценяването" class="slide level2">
+<h2>Как трябва да се промени оценяването</h2>
+<p>Ако продължим да оценяваме само крайни продукти, ще измерваме по-малко и ще допускаме повече.</p>
+<div class="fragment">
+<p>Затова оценяването трябва все по-често да включва:</p>
+</div>
+<ul>
+<li class="fragment">устна защита</li>
+<li class="fragment">анализ в клас</li>
+<li class="fragment">итеративни чернови</li>
+<li class="fragment">решаване на проблеми на живо</li>
+<li class="fragment">рефлексивно обяснение на направените избори</li>
+<li class="fragment">критика на резултати, генерирани от ИИ</li>
+<li class="fragment">задачи, обвързани с конкретен локален контекст</li>
+</ul>
+</section>
+<section id="смисълът-не-е-в-устойчиво-на-ии-оценяване" class="slide level2">
+<h2>Смисълът не е в „устойчиво на ИИ” оценяване</h2>
+<p>Може и да няма напълно устойчиво на ИИ оценяване.</p>
+<div class="fragment">
+<p>По-добра цел е:</p>
+</div>
+</section>
+<section id="оценяване-което-разкрива-приноса-на-студента" class="slide level2">
+<h2>Оценяване, което разкрива приноса на студента</h2>
+<p>Оценяване, при което собственият принос на студента става видим:</p>
+<ul>
+<li class="fragment">какво е забелязал</li>
+<li class="fragment">какво е отхвърлил</li>
+<li class="fragment">какво е променил</li>
+<li class="fragment">какво може да обоснове лично</li>
+</ul>
+</section>
+<section id="защо-това-е-важно-за-вас" class="slide level2">
+<h2>Защо това е важно за вас</h2>
+<p>В началото на университета е лесно човек да мисли, че целта е просто да предава работа, която изглежда добре.</p>
+<div class="fragment">
+<p>Но висшето образование би трябвало да развива:</p>
+</div>
+<ul>
+<li class="fragment">интелектуална самостоятелност</li>
+<li class="fragment">навици за проверка и поставяне под въпрос</li>
+<li class="fragment">увереност при несигурност</li>
+<li class="fragment">способност да се формира и защитава преценка</li>
+</ul>
+<div class="fragment">
+<p>Тези неща имат значение независимо дали ИИ го има, или не.</p>
+</div>
+</section>
+<section id="защо-това-е-важно-за-институцията" class="slide level2">
+<h2>Защо това е важно за институцията</h2>
+<p>Ако университетите не правят компетентността видима по достоверен начин, работодателите ще започнат да търсят различни сигнали.</p>
+<div class="fragment">
+<p>Това означава, че висшето образование вече трябва да прави три неща едновременно:</p>
+</div>
+<ul>
+<li class="fragment">да учи студентите как да работят с ИИ</li>
+<li class="fragment">да съхранява доверието в това какво означават оценките и дипломите</li>
+<li class="fragment">да защитава образованието като формиране, а не просто като производство на резултат</li>
+</ul>
+</section>
+<section id="полезен-контраст" class="slide level2">
+<h2>Полезен контраст</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<h3 id="стар-акцент">Стар акцент</h3>
+<ul>
+<li class="fragment">напиши есе</li>
+<li class="fragment">предай отговора</li>
+<li class="fragment">оценява се репродуцирането на знания</li>
+<li class="fragment">допуска се, че разбирането е корелирано с резултата</li>
+</ul>
+</div><div class="column" style="width:48%;">
+<h3 id="нов-акцент">Нов акцент</h3>
+<ul>
+<li class="fragment">формулиране на интересен проблем</li>
+<li class="fragment">тестване на отговора</li>
+<li class="fragment">обосноваване на решенията</li>
+<li class="fragment">пряко демонстриране на разбирането</li>
+</ul>
+</div></div>
+</section>
+<section id="идеята-в-едно-изречение" class="slide level2">
+<h2>Идеята в едно изречение</h2>
+<p>Ако ИИ прави студентските оценки лесни за придобиване, висшето образование трябва да премине от оценяване на продукти към оценяване на преценка.</p>
+</section>
+<section id="заключение" class="slide level2">
+<h2>Заключение</h2>
+<p>Появата на ИИ не прави образованието безсмислено.</p>
+<div class="fragment">
+<p>Тя прави централния въпрос по-труден за избягване.</p>
+</div>
+<div class="fragment">
+<p><strong>Ако студентите използват ИИ, какво преподаваме?</strong></p>
+</div>
+<div class="fragment">
+<p>Не само как се репродуцира съдържание.</p>
+</div>
+<div class="fragment">
+<p>А как се оценява, проверява, интерпретира и застава зад казаното.</p>
+</div>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="ako_studentite_izpolzvat_ai_kakvo_prepodavame_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
